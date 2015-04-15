@@ -1,0 +1,3 @@
+Welcome to the ArsMagica2 wiki!
+
+# EVERYTHING YOU NEED TO KNOW IS IN YOUR COMPENDIUM
