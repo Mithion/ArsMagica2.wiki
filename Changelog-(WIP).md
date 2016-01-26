@@ -1,7 +1,7 @@
 #1.4.0.009
 Community update! (This won't be a complete list, but we're doing our best)
 ##Features
-
+- No new features added in 1.4.0.009 yet!  Just fixes!
 
 ##Changes
 - Updated forge version
