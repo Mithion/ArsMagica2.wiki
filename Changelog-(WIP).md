@@ -1,14 +1,41 @@
-1.4.0.009
-- Community update! (This won't be a complete list, but we're doing our best)
-- Update: Improved death messages
+#1.4.0.009
+Community update! (This won't be a complete list, but we're doing our best)
 - Update: Updated forge version
-- Update: Grow component will grow flowers on grass
+- Update: Improved localization
+- Update: Rebalanced Entangle spell component
+- Update: Grow component will grow flowers on grass & do some more
+- Update: Keystones and locked objects now notify the player if misused
 - Update: Smoothed & improved boss animations
 - Update: Ars Magica potion effects will try to find an open potion ID on first launch
 - Update: Essence bag no longer requires sneak-use to open, just use
-- Fixed: Removed console spam
+- Update: Reflect now requires a witchwood log for crafting
+- Update: Less CPU load in some cases
+- Update: Spell targeting of creative players can be disabled in config
+- Update: Improved death messages
+- Fixed: Spell book keybinds now scroll in the correct direction
+- Fixed: Rift storage and soulbound items no longer disappear in the End
+- Fixed: Mod progress is no longer reset when changing dimensions
+- Fixed: Divine and Ender Intervention components no longer cause crashes
+- Fixed: Arcane Guardian no longer crashes if near other bosses
+- Fixed: Appropriation component now respects spawn
+- Fixed: Shrinking is more fluid and stable now
+- Fixed: Flowers now spawn with other world generation mods
+- Fixed: Arcane reconstructor animation now works on SMP
+- Fixed: Ars Magica no longer eats bandwith
+- Fixed: Witchwood forests now generate witchwood trees
+- Fixed: Dispensers no longer pick up Liquid Etherium (Blame Minecraft for this one)
+- Fixed: Cycling spell shape with an empty spell book no longer crashes
+- Fixed: Tarma roots properly respect Grow component and natural generation requirements
+- Fixed: Mob heads no longer crash imbument tables
+- Fixed: Chrono anchor properly stops when crossing dimensions
+- Fixed: Crafting table recipes now use ore dictionary
+- Fixed: Rift entity has a name now
+- Fixed: Power networks no longer "ghost" if broken in certain ways
+- Fixed: Dig component now breaks blocks properly
+- Fixed: Chrono anchor no longer conflicts with other mods that have death events
+- Fixed: Removed console spam & cleaned up logging
 - Fixed: Obelisk no longer causes network errors
-- Fixed: AM2 now works properly with Thermal Dynamics
+- Fixed: Ars Magica now works properly with Thermal Dynamics
 - Fixed: Dispel no longer desyncs clients
 - Fixed: Liquid Etherium has a name now
 - Fixed: /AMUICFG command is now purely client-side
@@ -18,9 +45,10 @@
 - Fixed: Some bosses not rendering properly
 - Fixed: Journal no longer restores spent experience
 - Fixed: Warding Candle no longer crashes if used on redstone ore
-- Fixed: Arcane Deconstructor and Magician's Workbench no longer duplicates items (they're not that magical!)
+- Fixed: Arcane Deconstructor and Magician's Workbench no longer duplicates items
 - Fixed: Keystone doors no longer drop wooden doors
 - Fixed: Essence bag no longer eats essences
-- Fixed: Rift storage and soulbound items no longer disappear in the End
+
+---
 
 This list is still being built, but feel free to add to it!
