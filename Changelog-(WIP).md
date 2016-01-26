@@ -25,7 +25,7 @@ Community update! (This won't be a complete list, but we're doing our best)
 - Fixed: Witchwood forests now generate witchwood trees
 - Fixed: Dispensers no longer pick up Liquid Etherium (Blame Minecraft for this one)
 - Fixed: Cycling spell shape with an empty spell book no longer crashes
-- Fixed: Tarma roots properly respect Grow component and natural generation requirements
+- Fixed: Tarma roots only spawn in dark places, but will not break due to light
 - Fixed: Mob heads no longer crash imbument tables
 - Fixed: Chrono anchor properly stops when crossing dimensions
 - Fixed: Crafting table recipes now use ore dictionary
