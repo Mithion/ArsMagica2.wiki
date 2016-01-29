@@ -7,6 +7,7 @@ Community update! (This won't be a complete list, but we're doing our best)
 - Updated forge version
 - Improved localization
 - Rebalanced Entangle spell component
+- Telekinesis does not require sneak to be held while adjusting distance
 - Grow component will grow flowers on grass & do some more
 - Keystones and locked objects now notify the player if misused
 - Smoothed & improved boss animations
@@ -20,6 +21,7 @@ Community update! (This won't be a complete list, but we're doing our best)
 
 ##Bug Fixes
 - Spell book keybinds now scroll in the correct direction
+- Scroll wheel now works properly in spell book and Telekinesis
 - Rift storage and soulbound items no longer disappear in the End
 - Mod progress is no longer reset when changing dimensions
 - Divine and Ender Intervention components no longer cause crashes
