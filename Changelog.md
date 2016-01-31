@@ -1,5 +1,5 @@
 #1.4.0.009
-Community update! (This won't be a complete list, but we're doing our best)
+Community update!
 ##Features
 - No new features added in 1.4.0.009 yet!  Just fixes!
 
@@ -61,7 +61,3 @@ Community update! (This won't be a complete list, but we're doing our best)
 - Arcane Deconstructor and Magician's Workbench no longer duplicates items
 - Keystone doors no longer drop wooden doors
 - Essence bag no longer eats essences
-
----
-
-This list is still being built, but feel free to add to it!
