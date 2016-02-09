@@ -18,6 +18,7 @@ Community update!
 - Spell targeting of creative players can be disabled in config
 - Improved death messages
 - Arcane reconstructor now deactivates when out of power
+- Patreon rewards are now tied to account UUID rather than name
 
 ##Bug Fixes
 - Spell book keybinds now scroll in the correct direction
@@ -61,3 +62,4 @@ Community update!
 - Arcane Deconstructor and Magician's Workbench no longer duplicates items
 - Keystone doors no longer drop wooden doors
 - Essence bag no longer eats essences
+- Cloaks now render properly for those who have them
